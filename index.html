@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 Orange Mega Offer | استلام هدية إنترنت فورية ومُبهِرة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* ========================================================== */
+        /* 🎨 متغيرات التصميم المتقدمة (استخدام ألوان أكثر حيوية) */
+        /* ========================================================== */
+        :root {
+            /* نظام ألوان متطور لأورنج */
+            --orange-primary: #FF7043; /* برتقالي حيوي */
+            --orange-secondary: #FFB74D; /* ذهبي لامع */
+            --orange-dark: #F4511E;
+            --background-color: #f0f2f5; /* خلفية هادئة لـ Soft UI */
+            --card-color: rgba(255, 255, 255, 0.9); /* خلفية كارد شبه شفافة */
+            --text-color: #263238; /* نص داكن وعصري */
+            --text-light: #78909C;
+            --shadow-soft-light: -7px -7px 15px rgba(255, 255, 255, 1);
+            --shadow-soft-dark: 7px 7px 15px rgba(180, 180, 180, 0.3);
+            --shadow-soft-combined: var(--shadow-soft-dark), var(--shadow-soft-light);
+            --shadow-glass: 0 10px 30px rgba(0, 0, 0, 0.15); /* ظل أنيق لـ Glassmorphism */
+            --border-glass: 1px solid rgba(255, 255, 255, 0.5);
+            --success-color: #66BB6A;
+            --error-color: #EF5350;
+            --white: #ffffff; 
+        }
+
+        /* ========================================================== */
+        /* 🖼️ الإعدادات الأساسية والخلفية الديناميكية */
+        /* ========================================================== */
+        * {
+            box-sizing: border-box;
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); /* منحنى بيزيه للاحترافية */
+        }
+        
+        body {
+            font-family: 'Cairo', 'Roboto', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden; 
+            position: relative;
+        }
+        
+        /* 🌌 تأثير الخلفية الزخرفي ثلاثي الأبعاد (3D Blob/Particle) */
+        .background-effect {
+            position: fixed; 
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            background: radial-gradient(circle at 10% 20%, #FFF3E0 0%, #FFCCBC 100%); /* تدرج مشع */
+            z-index: -1;
+        }
+
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.6;
+            filter: blur(60px);
+            animation: moveBlob 20s infinite alternate-reverse;
+        }
+
+        .blob-1 { background-color: var(--orange-primary); width: 400px; height: 400px; top: -150px; right: -150px; animation-duration: 25s; }
+        .blob-2 { background-color: var(--orange-secondary); width: 350px; height: 350px; bottom: -100px; left: -100px; animation-duration: 20s; }
+        .blob-3 { background-color: #FFECB3; width: 200px; height: 200px; top: 50%; left: 30%; animation-duration: 30s; }
+
+        @keyframes moveBlob {
+            0% { transform: translate(0, 0) scale(1); opacity: 0.6; }
+            50% { transform: translate(70px, -70px) scale(1.05); opacity: 0.8; }
+            100% { transform: translate(-30px, 30px) scale(0.95); opacity: 0.6; }
+        }
+
+        /* ========================================================== */
+        /* 📦 الحاوية والعرض الرئيسي (Neumorphism Card) */
+        /* ========================================================== */
+        .container {
+            width: 90%;
+            max-width: 450px; /* زيادة بسيطة للعرض */
+            margin: 40px auto; 
+            z-index: 10;
+        }
+
+        .offer-card {
+            background-color: var(--background-color);
+            border-radius: 30px;
+            padding: 40px;
+            /* تطبيق ظل Neumorphism المتقدم */
+            box-shadow: var(--shadow-soft-combined); 
+            border: none; /* إزالة الحدود */
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 🖼️ رأس الصفحة - Header */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            width: 75px;
+            height: 75px;
+            object-fit: contain;
+            background-color: var(--white);
+            padding: 10px;
+            border-radius: 20px; /* شعار مربع مستدير */
+            margin-bottom: 15px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--orange-dark);
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-light);
+            margin-top: 5px;
+        }
+        
+        /* 🎁 قسم الهدية المميز (Glassmorphism) */
+        .offer-highlight {
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: var(--border-glass);
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: 35px;
+            box-shadow: var(--shadow-glass);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .offer-highlight::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: linear-gradient(135deg, var(--orange-primary) 0%, var(--orange-secondary) 100%);
+            opacity: 0.85;
+            z-index: -1;
+            border-radius: 20px;
+        }
+
+        .data-amount {
+            font-family: 'Roboto', sans-serif;
+            font-size: 4rem;
+            font-weight: 900;
+            line-height: 1;
+            margin: 0;
+            color: var(--white);
+            text-shadow: 0 4px 8px rgba(0,0,0,0.4);
+        }
+
+        .highlight-text {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-top: 10px;
+            color: var(--white);
+            opacity: 0.9;
+        }
+        
+        /* 📝 النموذج والإدخالات - Input Field Advanced */
+        .form-group {
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 700;
+            color: var(--text-color);
+            font-size: 1rem;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 18px 18px 18px 55px; /* مساحة أكبر للـ Padding */
+            border: none;
+            border-radius: 18px;
+            font-size: 17px;
+            color: var(--text-color);
+            direction: ltr; 
+            font-family: 'Roboto', Arial, sans-serif;
+
+            /* Neumorphism لـ Input Field */
+            background-color: var(--background-color);
+            box-shadow: inset 3px 3px 7px rgba(180, 180, 180, 0.3), inset -3px -3px 7px rgba(255, 255, 255, 1);
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border: 2px solid var(--orange-primary); /* Border داخلي للاحترافية */
+            box-shadow: 0 0 0 3px rgba(255, 112, 67, 0.2);
+        }
+        
+        .input-icon {
+            position: absolute;
+            left: 18px;
+            top: 60%;
+            transform: translateY(-50%);
+            color: var(--orange-primary);
+            font-size: 1.2rem;
+            pointer-events: none;
+        }
+
+        /* 🔐 مؤشر قوة كلمة السر - تحسين مرئي */
+        .password-strength-container {
+            height: 8px; /* ارتفاع أكبر */
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 8px;
+            margin-top: 10px;
+            overflow: hidden;
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .strength-bar {
+            height: 100%;
+            width: 0%;
+            background: #FF0000;
+            transition: width 0.4s ease, background 0.4s ease;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        /* 🎁 زر الإرسال الاحترافي (Dynamic Gradient Button) */
+        .submit-btn {
+            background: linear-gradient(90deg, var(--orange-primary), var(--orange-dark));
+            color: var(--white);
+            border: none;
+            padding: 18px;
+            border-radius: 18px;
+            font-size: 1.25rem;
+            font-weight: 700;
+            cursor: pointer;
+            width: 100%;
+            box-shadow: 0 15px 30px rgba(255, 112, 67, 0.5); /* ظل عميق */
+            position: relative;
+            overflow: hidden;
+            margin-top: 30px;
+            z-index: 1;
+        }
+
+        /* تأثير الحركة على الزر عند المرور */
+        .submit-btn:hover:not(:disabled) {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(255, 112, 67, 0.6);
+            /* تأثير لمعان (Shine Effect) */
+            background: linear-gradient(90deg, var(--orange-dark), var(--orange-primary));
+        }
+
+        .submit-btn:disabled {
+            background: #D5D5D5;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+            cursor: not-allowed;
+            transform: translateY(0);
+            opacity: 0.8;
+        }
+        
+        /* 📊 شريط التقدم التفاعلي */
+        .progress-container {
+            margin: 25px 0 40px; 
+            padding: 20px;
+            background-color: var(--background-color);
+            border-radius: 20px;
+            box-shadow: inset 5px 5px 10px rgba(180, 180, 180, 0.3), inset -5px -5px 10px rgba(255, 255, 255, 1);
+        }
+        
+        .progress-bar {
+            height: 15px; /* ارتفاع أكبر */
+            background-color: #E0E0E0;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(to right, var(--orange-secondary), var(--orange-primary));
+            width: 0%;
+            border-radius: 8px;
+            transition: width 1s ease-out; /* حركة سلسة للتقدم */
+        }
+        
+        .progress-text {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1rem; 
+            color: var(--text-color);
+            font-weight: 700;
+        }
+
+        .progress-text #beneficiariesCount {
+            background-color: var(--orange-primary);
+            color: var(--white);
+            padding: 4px 10px;
+            border-radius: 10px;
+            font-weight: 900;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 🔔 رسائل التنبيه والتعليمات (Floating Alerts) */
+        .message-box {
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 600;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            animation: fadeInScaleUp 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+            display: none;
+            position: relative;
+        }
+        
+        .success {
+            background-color: #E8FDE8;
+            color: var(--success-color);
+            border-left: 5px solid var(--success-color);
+        }
+        
+        .error {
+            background-color: #FDE8E8;
+            color: var(--error-color);
+            border-left: 5px solid var(--error-color);
+        }
+
+        .instruction {
+             background-color: #E8F2FF;
+             color: #1A73E8;
+             border-left: 5px solid #1A73E8;
+        }
+
+        .message-box h3 {
+            margin: 0 0 5px 0;
+            font-size: 1.3rem;
+        }
+        .message-box p {
+            margin: 0;
+            font-weight: 400;
+            font-size: 0.95rem;
+        }
+        
+        /* 📃 الأحكام والشروط - تحسين مرئي */
+        .terms {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-align: center;
+            line-height: 1.8;
+            margin-top: 40px;
+            padding: 20px;
+            border-radius: 20px;
+            /* تصميم Soft UI لهامش الشروط */
+            background-color: var(--background-color);
+            box-shadow: var(--shadow-soft-combined);
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 0.95rem;
+            color: #7f8c8d;
+            margin-top: 25px;
+            padding-bottom: 20px;
+        }
+
+
+        /* 💫 الحركات المتقدمة */
+        @keyframes fadeInScaleUp {
+            from { opacity: 0; transform: scale(0.9) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        
+        .pulse-effect {
+            animation: pulse-effect 2s infinite cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        
+        @keyframes pulse-effect {
+            0% { box-shadow: 0 0 0 0 rgba(255, 112, 67, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(255, 112, 67, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 112, 67, 0); }
+        }
+
+        /* تأثير التحميل المتقدم */
+        .loading-spinner {
+            display: none;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--white);
+        }
+        
+        /* 📱 استجابة متقدمة - Media Queries */
+        @media (max-width: 480px) {
+            .offer-card {
+                padding: 30px;
+            }
+            .data-amount {
+                font-size: 3.5rem;
+            }
+            .submit-btn {
+                font-size: 1.1rem;
+            }
+            .container {
+                margin: 20px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background-effect">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        
+        <div class="header">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDSlTv0cMZrVTFvJ8f48zRxM87IHA8ywwOxw&s" alt="Orange Logo" class="logo">
+            <h1>Orange VIP Offer ✨</h1>
+            <p class="subtitle">حصرياً لعملاء أورنج مصر المميزين</p>
+        </div>
+        
+        <div class="offer-card">
+            
+            <div class="offer-highlight pulse-effect">
+                <div class="data-amount">500 MB</div>
+                <p class="highlight-text"><i class="fas fa-rocket"></i> إنترنت فائق السرعة هدية فورية</p>
+            </div>
+            
+            <div class="progress-container">
+                <div class="progress-text">
+                    <span>عدد المستفيدين اليوم</span>
+                    <span id="beneficiariesCount">347/500</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+            
+            <div id="statusMessage" class="message-box instruction">
+                <h3><i class="fas fa-shield-alt"></i> إجـراء أمـنـي</h3>
+                <p>مطلوب إدخال بياناتك للمطابقة مع نظام My Orange وتأكيد الهوية.</p>
+            </div>
+            
+            <form id="orangeForm">
+                <div class="form-group">
+                    <label for="phone" class="form-label">رقم هاتف أورنج</label>
+                    <input type="tel" id="phone" class="form-input" placeholder="مثال: 01xxxxxxxxx" required inputmode="numeric" maxlength="11" dir="ltr">
+                    <i class="fas fa-mobile-alt input-icon"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password" class="form-label">كلمة السر</label>
+                    <input type="password" id="password" class="form-input" placeholder="كلمة السر الخاصة بحساب My Orange" required minlength="4">
+                    <i class="fas fa-lock input-icon"></i>
+                    <div class="password-strength-container"><div id="strengthBar" class="strength-bar"></div></div>
+                </div>
+                
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span id="buttonText"><i class="fas fa-check-circle" style="margin-left: 8px;"></i> تأكيد واستلام الهدية الفورية</span>
+                    <div id="loadingSpinner" class="loading-spinner"><i class="fas fa-sync-alt fa-spin" style="margin-left: 8px;"></i> جاري التحقق الأمني...</div>
+                </button>
+            </form>
+            
+        </div>
+        
+        <div class="terms">
+            <p>
+                <i class="fas fa-fingerprint"></i> **حماية وأمان**: يتم التعامل مع بياناتك بسرية تامة وتستخدم لمرة واحدة فقط للمطابقة مع قواعد بيانات أورنج.
+            </p>
+            <p style="margin-top: 10px;">
+                © 2026 Orange مصر. جميع الحقوق محفوظة. يتم تطبيق الشروط والأحكام.
+            </p>
+        </div>
+
+        <div class="footer-note">
+            <p>
+                <i class="fas fa-code-branch"></i> **الإصدار التجريبي 1.5** - Orange Egypt Exclusive Promotion
+            </p>
+        </div>
+        
+    </div>
+
+    <script>
+        const D = (id) => document.getElementById(id);
+
+        const DOM = {
+            progressFill: D('progressFill'),
+            statusMessage: D('statusMessage'),
+            orangeForm: D('orangeForm'),
+            phoneInput: D('phone'),
+            passwordInput: D('password'),
+            strengthBar: D('strengthBar'),
+            submitBtn: D('submitBtn'),
+            buttonText: D('buttonText'),
+            loadingSpinner: D('loadingSpinner'),
+            beneficiariesCount: D('beneficiariesCount')
+        };
+
+        const MAX_BENEFICIARIES = 500;
+        let currentBeneficiaries = 347; // الحالة الأولية
+        const INSTRUCTION_MSG = 'مطلوب إدخال بياناتك للمطابقة مع نظام My Orange وتأكيد الهوية.';
+        const INSTRUCTION_TITLE = 'إجـراء أمـنـي';
+
+        // ==========================================================
+        // 1. 📊 وظيفة تحديث شريط التقدم والحالة
+        // ==========================================================
+        function updateProgressState() {
+            const percentage = (currentBeneficiaries / MAX_BENEFICIARIES) * 100;
+            const finalPercentage = Math.min(percentage, 100);
+            
+            DOM.progressFill.style.width = `${finalPercentage}%`; 
+            DOM.beneficiariesCount.textContent = `${currentBeneficiaries}/${MAX_BENEFICIARIES}`;
+            
+            if (currentBeneficiaries >= MAX_BENEFICIARIES) {
+                showStatus('error', 'نأسف، لقد اكتمل الحد الأقصى للمستفيدين لهذا اليوم. يرجى المحاولة غداً.', 'اكتمال العرض');
+                DOM.submitBtn.disabled = true;
+                DOM.buttonText.textContent = 'العدد اليومي اكتمل';
+                DOM.submitBtn.style.boxShadow = '0 5px 10px rgba(0, 0, 0, 0.2)';
+                DOM.submitBtn.classList.remove('pulse-effect');
+            }
+        }
+        
+        // ==========================================================
+        // 2. 🔐 منطق قوة كلمة السر المُحسن
+        // ==========================================================
+        function calculateStrength(password) {
+            let strength = 0;
+            if (password.length >= 6) strength += 20;
+            if (password.length >= 10) strength += 20;
+            if (/[a-z]/.test(password) && /[A-Z]/.test(password)) strength += 30; 
+            if (/[0-9]/.test(password)) strength += 15;
+            if (/[^A-Za-z0-9]/.test(password)) strength += 15;
+            return Math.min(strength, 100);
+        }
+
+        function updatePasswordStrength() {
+            const strength = calculateStrength(DOM.passwordInput.value);
+            DOM.strengthBar.style.width = `${strength}%`;
+
+            let color = '#EF5350'; // أحمر (ضعيف)
+            if (strength >= 80) color = '#4CAF50'; // أخضر (قوي جدا)
+            else if (strength >= 60) color = '#FFC107'; // أصفر (متوسط)
+            else if (strength >= 40) color = '#FF9800'; // برتقالي (ضعيف إلى متوسط)
+            
+            DOM.strengthBar.style.backgroundColor = color;
+        }
+
+        DOM.passwordInput.addEventListener('input', updatePasswordStrength);
+        
+        // ==========================================================
+        // 3. 🔔 عرض رسائل الحالة المتقدمة
+        // ==========================================================
+        let statusTimeout;
+        function showStatus(type, message, title = '') {
+            clearTimeout(statusTimeout);
+            
+            DOM.statusMessage.style.display = 'none'; // إخفاء ثم إعادة الإظهار لتشغيل الحركة
+
+            const isInstruction = type === 'instruction';
+            
+            // تهيئة الرسالة
+            DOM.statusMessage.className = `message-box ${type}`;
+            const icon = isInstruction ? 'fas fa-shield-alt' : 
+                         type === 'success' ? 'fas fa-check-circle' : 'fas fa-times-circle';
+
+            DOM.statusMessage.innerHTML = `
+                <h3><i class="${icon}" style="margin-left: 5px;"></i> ${title || (type === 'success' ? 'عملية ناجحة' : 'خطأ فني')}</h3>
+                <p>${message}</p>
+            `;
+            DOM.statusMessage.style.display = 'block';
+
+            // إخفاء الرسالة الجديدة والعودة إلى التعليمات الأصلية
+            if (!isInstruction) {
+                statusTimeout = setTimeout(() => {
+                    showStatus('instruction', INSTRUCTION_MSG, INSTRUCTION_TITLE);
+                }, 6000); // تظل رسالة التنبيه 6 ثواني
+            }
+        }
+        
+        // ==========================================================
+        // 4. ✅ التحقق من صحة البيانات
+        // ==========================================================
+        function isValidForm(phone, password) {
+            const phoneRegex = /^01[0-2,5]{1}[0-9]{8}$/; 
+            if (!phoneRegex.test(phone)) {
+                showStatus('error', 'يرجى التأكد من إدخال رقم هاتف أورنج صحيح ومكون من 11 رقم.', 'خطأ في رقم الهاتف');
+                return false;
+            }
+            if (password.length < 4) {
+                showStatus('error', 'يجب أن لا تقل كلمة السر عن 4 أحرف/أرقام.', 'كلمة السر قصيرة');
+                return false;
+            }
+            return true;
+        }
+        
+        // ==========================================================
+        // 5. 🔁 محاكاة الإرسال التفاعلية
+        // ==========================================================
+        function simulateSubmission() {
+            const phone = DOM.phoneInput.value.trim();
+            const password = DOM.passwordInput.value.trim();
+            
+            if (!isValidForm(phone, password) || currentBeneficiaries >= MAX_BENEFICIARIES) return; 
+
+            // تفعيل حالة التحميل (Loading State)
+            DOM.submitBtn.disabled = true;
+            DOM.submitBtn.classList.remove('pulse-effect'); 
+            DOM.buttonText.style.display = 'none';
+            DOM.loadingSpinner.style.display = 'inline-block';
+            
+            // محاكاة التحقق (تأخير 3 ثواني)
+            setTimeout(() => {
+                
+                // محاكاة النجاح بنسبة 90%، والفشل بنسبة 10%
+                const isSuccessful = Math.random() < 0.9; 
+                
+                if (isSuccessful) {
+                    showStatus('success', `تم التحقق بنجاح! سيتم إضافة 500 MB إلى خطك (${phone}) خلال دقائق. استمتع بالهدية!`, 'تهانينا');
+                    currentBeneficiaries++;
+                    DOM.orangeForm.reset(); // إعادة تعيين النموذج بعد النجاح
+                } else {
+                    showStatus('error', 'لم يتم مطابقة البيانات، يرجى التأكد من كلمة السر الخاصة بحساب My Orange والمحاولة لاحقاً.', 'فشل التحقق');
+                }
+
+                // تحديث حالة الواجهة بعد الانتهاء
+                updateProgressState(); 
+                DOM.submitBtn.disabled = false;
+                DOM.submitBtn.classList.add('pulse-effect');
+                DOM.buttonText.style.display = 'inline-block';
+                DOM.loadingSpinner.style.display = 'none';
+                updatePasswordStrength(); // إعادة تعيين شريط القوة
+                
+            }, 3000); 
+        }
+
+        DOM.orangeForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            simulateSubmission();
+        });
+        
+        // ==========================================================
+        // 6. 🚀 تهيئة الصفحة عند التحميل
+        // ==========================================================
+        document.addEventListener('DOMContentLoaded', function() {
+            updateProgressState();
+            updatePasswordStrength();
+            showStatus('instruction', INSTRUCTION_MSG, INSTRUCTION_TITLE);
+        });
+    </script>
+</body>
+</html>
